@@ -28,7 +28,9 @@ If you want it implemented, customized, or connected to your POS and roast log, 
 - Custom versions (with your origins, processes and equipment)
 - Monthly reports and alerts (stock, degassing, demand forecast)
 
-Contact: **info@coffeetradingsociety.com**
+**Contact**  
+Email: info@coffeetradingsociety.com  
+Web: https://coffeetradingsociety.com/
 
 ## License
 
