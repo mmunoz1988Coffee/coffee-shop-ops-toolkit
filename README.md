@@ -5,7 +5,8 @@ Open-source toolkit for specialty coffee shops that want to improve operations w
 ## What's included
 
 - **Roast Log Template** — CSV template to track every roast (origin, batch, green kg, roasted kg, loss %, destination).
-- **Degassing Calculator** — Simple Python script that tells you when a batch is ready to pack based on roast level and process.
+- **Degassing Calculator** — Python script that calculates when a batch is ready to pack based on process, variety, altitude, soil and density.
+- **Density & Roast Profile Guide** — Helps interpret densimeter readings and suggests DTR ranges.
 - **Grok Bot Prompt Templates** — Ready-to-use prompts for Roast Ops, Inventory Alerts, and Daily Sales Analysis.
 
 ## Why this exists
@@ -17,6 +18,17 @@ Running a specialty coffee shop involves a lot of small data points: when a coff
 1. Copy the roast log template into a Google Sheet or Excel.
 2. Run the degassing calculator with your roast data.
 3. Adapt the Grok bot prompts to your own operation.
+
+## Want this set up for your coffee shop?
+
+The toolkit is free and open source.  
+If you want it implemented, customized, or connected to your POS and roast log, I offer:
+
+- One-time setup and training
+- Custom versions (with your origins, processes and equipment)
+- Monthly reports and alerts (stock, degassing, demand forecast)
+
+Contact: **info@coffeetradingsociety.com**
 
 ## License
 
